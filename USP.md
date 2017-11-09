@@ -4,7 +4,6 @@
 * functional coding style(written in Elixir and Phoenix)
 * code is not _clever_, so quite easy to read and understand
 * (mediocre) test coverage
-
 * code of conduct
 * proper community management (typical response time <1 day)
 * complaint management
