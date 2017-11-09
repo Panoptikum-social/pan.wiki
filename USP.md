@@ -10,3 +10,4 @@
 * privacy by design
 * weekly blog, > 50 blog posts 
 * all talks on Panoptikum are published on the community page as well
+* hosting bi-weekly Vienna Beamers meetup 
