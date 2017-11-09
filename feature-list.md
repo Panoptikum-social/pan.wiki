@@ -18,6 +18,8 @@
   * gigs
   * photo
   * business card
+  * delegations (to members of groups)
+  * redirections (from deprecated aliases)
 * follows (I wan't to be notified about news)
 * (notification system ... almost not used yet)
 * subscriptions (I claim to listen to a podcast)
