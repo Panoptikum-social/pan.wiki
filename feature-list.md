@@ -1,5 +1,8 @@
 * Podcast directory, as of 2017-11-09
   * 25,595 podcasts
+    * subscribe via barcode
+    * web player
+    * cross linked to episodes, personas, categories, ...)
   * 1,432,892 episodes
   * 155 categories
   * 59,886 personas
@@ -10,6 +13,11 @@
 * Top 10 subscribed Podcasts
 * Top 5 liked Podcasts
 * Podcaster profile
+  * free form (markdown text)
+  * engagements
+  * gigs
+  * photo
+  * business card
 * follows (I wan't to be notified about news)
 * (notification system ... almost not used yet)
 * subscriptions (I claim to listen to a podcast)
