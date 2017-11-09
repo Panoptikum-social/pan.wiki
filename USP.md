@@ -12,3 +12,4 @@
 * all talks on Panoptikum are published on the community page as well
 * hosting bi-weekly Vienna Beamers meetup 
 * open roadmap
+* issue tracker
